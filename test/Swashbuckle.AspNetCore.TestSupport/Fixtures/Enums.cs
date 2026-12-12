@@ -32,6 +32,18 @@ public enum LongEnum : long
     Value8 = 8,
 }
 
+public enum UIntEnum : uint
+{
+    None = 0,
+    Max = uint.MaxValue,
+}
+
+public enum ULongEnum : ulong
+{
+    None = 0,
+    Max = ulong.MaxValue,
+}
+
 public enum IntEnumWithDuplicateValues : int
 {
     Unknown = 0,

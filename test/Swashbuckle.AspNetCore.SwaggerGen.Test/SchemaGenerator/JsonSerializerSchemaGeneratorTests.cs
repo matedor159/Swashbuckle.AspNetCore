@@ -88,6 +88,8 @@ public class JsonSerializerSchemaGeneratorTests
     [InlineData(typeof(LongEnum), JsonSchemaType.Integer, "int64", "2", "4", "8")]
     [InlineData(typeof(IntEnum?), JsonSchemaType.Integer, "int32", "2", "4", "8")]
     [InlineData(typeof(LongEnum?), JsonSchemaType.Integer, "int64", "2", "4", "8")]
+    [InlineData(typeof(UIntEnum), JsonSchemaType.Integer, "int32", "0", "4294967295")]
+    [InlineData(typeof(ULongEnum), JsonSchemaType.Integer, "int64", "0", "18446744073709551615")]
     public void GenerateSchema_GeneratesReferencedEnumSchema_IfEnumOrNullableEnumType(
         Type type,
         JsonSchemaType expectedType,
