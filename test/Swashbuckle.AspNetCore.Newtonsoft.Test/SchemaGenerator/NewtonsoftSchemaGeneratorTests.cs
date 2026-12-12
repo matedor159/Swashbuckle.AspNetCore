@@ -87,6 +87,8 @@ public class NewtonsoftSchemaGeneratorTests
         { typeof(LongEnum), JsonSchemaTypes.Integer, "int64", 3 },
         { typeof(IntEnum?), JsonSchemaTypes.Integer, "int32", 3 },
         { typeof(LongEnum?), JsonSchemaTypes.Integer, "int64", 3 },
+        { typeof(UIntEnum), JsonSchemaTypes.Integer, "int32", 2 },
+        { typeof(ULongEnum), JsonSchemaTypes.Integer, "int64", 2 },
     };
 
     [Theory]
